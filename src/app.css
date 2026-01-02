@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@source '../node_modules/layerchart/dist';
+
+@import '@layerstack/tailwind/core.css';
+@import '@layerstack/tailwind/themes/basic.css';
+
+body { @apply p-4; }
